@@ -1,7 +1,7 @@
 {
-  "name": "Eldenforja",
-  "short_name": "Eldenforja",
-  "description": "RPG de navegador por turnos: forje o herói e recupere o Fogo Original.",
+  "name": "Ilenaris",
+  "short_name": "Ilenaris",
+  "description": "RPG de navegador: lembre quem você foi e conserte a Roda da Vida.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
