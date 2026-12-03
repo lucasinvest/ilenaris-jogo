@@ -1,3 +1,3 @@
-# Eldenforja
+# Ilenaris
 
-Build jogável do Eldenforja. O código-fonte é privado.
+Versão jogável do Ilenaris. O código-fonte é privado.
