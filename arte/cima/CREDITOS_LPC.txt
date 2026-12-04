@@ -1,0 +1,1284 @@
+Personagens humanos: Liberated Pixel Cup (LPC) e o Universal LPC Spritesheet Character Generator.
+https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator
+As camadas foram recoloridas e combinadas para o Ilenaris.
+
+Autores: Ahmad3366, Barbara Riviera, Benjamin K. Smith (BenCreating), Bluecarrot16, Carlo Enrico Victoria (Nemisys), Durrani, Eliza Wyatt (ElizaWy), ElizaWy, Evert, Fabzy, JaidynReiman, Joe White, Johannes Sjölund (wulax), Lanea Zimmerman (Sharm), Luke Mehl, Manuel Riecke (MrBeast), Marcel van de Steeg (MadMarcel), Matthew Krohn (Makrohn), Matthew Krohn (makrohn), Michael Whitlock (bigbeargames), MuffinElZangano, Napsio (Vitruvian Studio), Nila122, Pierre Vigier (pvigier), Stephen Challener (Redshrike), Thane Brimhall (pennomi), TheraHedwig, Tuomo Untinen (reemax), bluecarrot16, laetissima, thecilekli
+
+Licenças: CC-BY, CC-BY 3.0, CC-BY 3.0+, CC-BY-SA 3.0, CC0, GPL 2.0, GPL 3.0, OGA-BY 3.0, OGA-BY 3.0+, OGA-SA 3.0
+
+Arquivos usados:
+
+arms/armour/plate/male/hurt.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+
+arms/armour/plate/male/slash.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+
+arms/armour/plate/male/walk.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+
+arms/armour/plate/thin/hurt.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+arms/armour/plate/thin/slash.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+arms/armour/plate/thin/walk.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+arms/bracers/male/hurt.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+arms/bracers/male/slash.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+arms/bracers/male/walk.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+arms/bracers/thin/hurt.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+arms/bracers/thin/slash.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+arms/bracers/thin/walk.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+beards/beard/basic/hurt.png
+  Autores: JaidynReiman, Carlo Enrico Victoria (Nemisys)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-white-beard
+
+beards/beard/basic/slash.png
+  Autores: JaidynReiman, Carlo Enrico Victoria (Nemisys)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-white-beard
+
+beards/beard/basic/walk.png
+  Autores: JaidynReiman, Carlo Enrico Victoria (Nemisys)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-white-beard
+
+beards/beard/medium/hurt.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+beards/beard/medium/slash.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+beards/beard/medium/walk.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+beards/beard/winter/male/hurt.png
+  Autores: bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-santa
+
+beards/beard/winter/male/slash.png
+  Autores: bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-santa
+
+beards/beard/winter/male/walk.png
+  Autores: bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-santa
+
+beards/mustache/basic/hurt.png
+  Autores: JaidynReiman, Carlo Enrico Victoria (Nemisys)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-brunet-mustache
+
+beards/mustache/basic/slash.png
+  Autores: JaidynReiman, Carlo Enrico Victoria (Nemisys)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-brunet-mustache
+
+beards/mustache/basic/walk.png
+  Autores: JaidynReiman, Carlo Enrico Victoria (Nemisys)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-brunet-mustache
+
+body/bodies/female/hurt.png
+  Autores: Benjamin K. Smith (BenCreating), bluecarrot16, TheraHedwig, Evert, MuffinElZangano, Durrani, Pierre Vigier (pvigier), ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-ladies,https://opengameart.org/content/lpc-7-womens-shirts,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-revised-character-basics,https://gitlab.com/vagabondgame/lpc-characters,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+
+body/bodies/female/slash.png
+  Autores: Benjamin K. Smith (BenCreating), bluecarrot16, TheraHedwig, Evert, MuffinElZangano, Durrani, Pierre Vigier (pvigier), ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-ladies,https://opengameart.org/content/lpc-7-womens-shirts,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-revised-character-basics,https://gitlab.com/vagabondgame/lpc-characters,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+
+body/bodies/female/walk.png
+  Autores: Benjamin K. Smith (BenCreating), bluecarrot16, TheraHedwig, Evert, MuffinElZangano, Durrani, Pierre Vigier (pvigier), ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-ladies,https://opengameart.org/content/lpc-7-womens-shirts,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-revised-character-basics,https://gitlab.com/vagabondgame/lpc-characters,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle
+
+body/bodies/male/hurt.png
+  Autores: bluecarrot16, JaidynReiman, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle,https://opengameart.org/content/lpc-revised-character-basics,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-character-bases
+
+body/bodies/male/slash.png
+  Autores: bluecarrot16, JaidynReiman, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle,https://opengameart.org/content/lpc-revised-character-basics,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-character-bases
+
+body/bodies/male/walk.png
+  Autores: bluecarrot16, JaidynReiman, Benjamin K. Smith (BenCreating), Evert, Eliza Wyatt (ElizaWy), TheraHedwig, MuffinElZangano, Durrani, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-male-jumping-animation-by-durrani,https://opengameart.org/content/lpc-runcycle-and-diagonal-walkcycle,https://opengameart.org/content/lpc-revised-character-basics,https://opengameart.org/content/lpc-be-seated,https://opengameart.org/content/lpc-runcycle-for-male-muscular-and-pregnant-character-bases-with-modular-heads,https://opengameart.org/content/lpc-jump-expanded,https://opengameart.org/content/lpc-character-bases
+
+feet/armour/plate/male/hurt.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+feet/armour/plate/male/slash.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+feet/armour/plate/male/walk.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+feet/armour/plate/thin/hurt.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+feet/armour/plate/thin/slash.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+feet/armour/plate/thin/walk.png
+  Autores: Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+feet/boots/basic/male/hurt.png
+  Autores: JaidynReiman, bluecarrot16, Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/basic/male/slash.png
+  Autores: JaidynReiman, bluecarrot16, Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/basic/male/walk.png
+  Autores: JaidynReiman, bluecarrot16, Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/basic/thin/hurt.png
+  Autores: JaidynReiman, bluecarrot16, Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/basic/thin/slash.png
+  Autores: JaidynReiman, bluecarrot16, Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/basic/thin/walk.png
+  Autores: JaidynReiman, bluecarrot16, Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/fold/male/hurt.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/fold/male/slash.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/fold/male/walk.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/fold/thin/hurt.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/fold/thin/slash.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/fold/thin/walk.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/rimmed/male/hurt.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/rimmed/male/slash.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/rimmed/male/walk.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/rimmed/thin/hurt.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/rimmed/thin/slash.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/boots/rimmed/thin/walk.png
+  Autores: JaidynReiman
+  Licenças: OGA-BY 3.0+, CC-BY 3.0+, GPL 3.0
+  https://opengameart.org/content/lpc-kimono-relm,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/sandals/male/hurt.png
+  Autores: Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/sandals/male/slash.png
+  Autores: Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/sandals/male/walk.png
+  Autores: Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/sandals/thin/hurt.png
+  Autores: Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/sandals/thin/slash.png
+  Autores: Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/sandals/thin/walk.png
+  Autores: Nila122, JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-roman-armor,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/shoes/basic/male/hurt.png
+  Autores: JaidynReiman, bluecarrot16, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/shoes/basic/male/slash.png
+  Autores: JaidynReiman, bluecarrot16, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/shoes/basic/male/walk.png
+  Autores: JaidynReiman, bluecarrot16, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/shoes/basic/thin/hurt.png
+  Autores: JaidynReiman, Joe White, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/shoes/basic/thin/slash.png
+  Autores: JaidynReiman, Joe White, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+feet/shoes/basic/thin/walk.png
+  Autores: JaidynReiman, Joe White, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-socks-shoes
+
+hair/balding/adult/hurt.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://opengameart.org/content/lpc-hair
+
+hair/balding/adult/slash.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://opengameart.org/content/lpc-hair
+
+hair/balding/adult/walk.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://opengameart.org/content/lpc-hair
+
+hair/bangs_bun/adult/hurt.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+hair/bangs_bun/adult/slash.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+hair/bangs_bun/adult/walk.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+hair/bob/adult/hurt.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+hair/bob/adult/slash.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+hair/bob/adult/walk.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-hair,https://github.com/ElizaWy/LPC/blob/main/Characters/Hair,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+hair/braid/adult/fg/hurt.png
+  Autores: Nila122, ElizaWy
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0, GPL 2.0
+  https://opengameart.org/content/3-hairs-for-lpc,https://opengameart.org/content/lpc-hair
+
+hair/braid/adult/fg/slash.png
+  Autores: Nila122, ElizaWy
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0, GPL 2.0
+  https://opengameart.org/content/3-hairs-for-lpc,https://opengameart.org/content/lpc-hair
+
+hair/braid/adult/fg/walk.png
+  Autores: Nila122, ElizaWy
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0, GPL 2.0
+  https://opengameart.org/content/3-hairs-for-lpc,https://opengameart.org/content/lpc-hair
+
+hair/bunches/adult/fg/hurt.png
+  Autores: JaidynReiman, Barbara Riviera, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/concept-art-for-lpc-entry,https://opengameart.org/content/lpc-expanded-hair
+
+hair/bunches/adult/fg/slash.png
+  Autores: JaidynReiman, Barbara Riviera, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/concept-art-for-lpc-entry,https://opengameart.org/content/lpc-expanded-hair
+
+hair/bunches/adult/fg/walk.png
+  Autores: JaidynReiman, Barbara Riviera, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/concept-art-for-lpc-entry,https://opengameart.org/content/lpc-expanded-hair
+
+hair/buzzcut/adult/hurt.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://opengameart.org/content/lpc-hair
+
+hair/buzzcut/adult/slash.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://opengameart.org/content/lpc-hair
+
+hair/buzzcut/adult/walk.png
+  Autores: ElizaWy
+  Licenças: OGA-BY 3.0
+  https://opengameart.org/content/lpc-hair
+
+hair/long/adult/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long/adult/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long/adult/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long_straight/adult/hurt.png
+  Autores: JaidynReiman, thecilekli, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-long-straight-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long_straight/adult/slash.png
+  Autores: JaidynReiman, thecilekli, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-long-straight-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long_straight/adult/walk.png
+  Autores: JaidynReiman, thecilekli, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-long-straight-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long_tied/adult/fg/hurt.png
+  Autores: JaidynReiman, thecilekli, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-long-tied-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long_tied/adult/fg/slash.png
+  Autores: JaidynReiman, thecilekli, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-long-tied-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+
+hair/long_tied/adult/fg/walk.png
+  Autores: JaidynReiman, thecilekli, bluecarrot16
+  Licenças: CC0
+  https://opengameart.org/content/lpc-long-tied-hair-with-12-colors,https://opengameart.org/content/lpc-hair,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy1/adult/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy1/adult/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy1/adult/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy2/adult/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy2/adult/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy2/adult/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/messy3/adult/hurt.png
+  Autores: Fabzy, bluecarrot16
+  Licenças: CC-BY-SA 3.0
+  https://opengameart.org/content/the-revolution-hair,https://opengameart.org/content/lpc-hair
+
+hair/messy3/adult/slash.png
+  Autores: Fabzy, bluecarrot16
+  Licenças: CC-BY-SA 3.0
+  https://opengameart.org/content/the-revolution-hair,https://opengameart.org/content/lpc-hair
+
+hair/messy3/adult/walk.png
+  Autores: Fabzy, bluecarrot16
+  Licenças: CC-BY-SA 3.0
+  https://opengameart.org/content/the-revolution-hair,https://opengameart.org/content/lpc-hair
+
+hair/parted/adult/hurt.png
+  Autores: JaidynReiman, Joe White, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24,https://opengameart.org/content/lpc-expanded-hair
+
+hair/parted/adult/slash.png
+  Autores: JaidynReiman, Joe White, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24,https://opengameart.org/content/lpc-expanded-hair
+
+hair/parted/adult/walk.png
+  Autores: JaidynReiman, Joe White, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24,https://opengameart.org/content/lpc-expanded-hair
+
+hair/pixie/adult/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/pixie/adult/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/pixie/adult/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/plain/adult/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast), Joe White
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/ponytail-and-plain-hairstyles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/plain/adult/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast), Joe White
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/ponytail-and-plain-hairstyles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/plain/adult/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast), Joe White
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/ponytail-and-plain-hairstyles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/ponytail/adult/fg/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/ponytail/adult/fg/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/ponytail/adult/fg/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/princess/adult/fg/hurt.png
+  Autores: JaidynReiman, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/princess/adult/fg/slash.png
+  Autores: JaidynReiman, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/princess/adult/fg/walk.png
+  Autores: JaidynReiman, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/shorthawk/adult/hurt.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/shorthawk/adult/slash.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hair/shorthawk/adult/walk.png
+  Autores: JaidynReiman, Manuel Riecke (MrBeast)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-expanded-hair
+
+hat/cloth/bandana/adult/hurt.png
+  Autores: Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/bandana/adult/slash.png
+  Autores: Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/bandana/adult/walk.png
+  Autores: Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/bandana2/adult/hurt.png
+  Autores: Napsio (Vitruvian Studio), JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Marcel van de Steeg (MadMarcel)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/bandana2/adult/slash.png
+  Autores: Napsio (Vitruvian Studio), JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Marcel van de Steeg (MadMarcel)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/bandana2/adult/walk.png
+  Autores: Napsio (Vitruvian Studio), JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Marcel van de Steeg (MadMarcel)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://github.com/makrohn/Universal-LPC-spritesheet/commit/f50007cb47c235d8896cafae7a613f0b6a9a09a8?short_path=02b86d4#diff-02b86d45789a3e3e8e79519c7d17d15c9e6ecc9b4ddecb1bcd8dfbbaef430b75,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/hood/adult/hurt.png
+  Autores: Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/hood/adult/slash.png
+  Autores: Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/hood/adult/walk.png
+  Autores: Johannes Sjölund (wulax), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/leather_cap/adult/hurt.png
+  Autores: Johannes Sjölund (wulax), Matthew Krohn (Makrohn), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/leather_cap/adult/slash.png
+  Autores: Johannes Sjölund (wulax), Matthew Krohn (Makrohn), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/cloth/leather_cap/adult/walk.png
+  Autores: Johannes Sjölund (wulax), Matthew Krohn (Makrohn), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/formal/bowler/adult/hurt.png
+  Autores: bluecarrot16
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/formal/bowler/adult/slash.png
+  Autores: bluecarrot16
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/formal/bowler/adult/walk.png
+  Autores: bluecarrot16
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/formal/tiara/adult/hurt.png
+  Autores: Luke Mehl
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/female-mage-clothing-set,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/formal/tiara/adult/slash.png
+  Autores: Luke Mehl
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/female-mage-clothing-set,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/formal/tiara/adult/walk.png
+  Autores: Luke Mehl
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/female-mage-clothing-set,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/helmet/kettle/adult/hurt.png
+  Autores: Johannes Sjölund (wulax), JaidynReiman, Napsio (Vitruvian Studio)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/helmet/kettle/adult/slash.png
+  Autores: Johannes Sjölund (wulax), JaidynReiman, Napsio (Vitruvian Studio)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/helmet/kettle/adult/walk.png
+  Autores: Johannes Sjölund (wulax), JaidynReiman, Napsio (Vitruvian Studio)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/magic/wizard/base/adult/hurt.png
+  Autores: Michael Whitlock (bigbeargames), Tuomo Untinen (reemax), JaidynReiman
+  Licenças: CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-items-and-game-effects,https://opengameart.org/content/lpc-pointed-hats,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/magic/wizard/base/adult/slash.png
+  Autores: Michael Whitlock (bigbeargames), Tuomo Untinen (reemax), JaidynReiman
+  Licenças: CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-items-and-game-effects,https://opengameart.org/content/lpc-pointed-hats,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+hat/magic/wizard/base/adult/walk.png
+  Autores: Michael Whitlock (bigbeargames), Tuomo Untinen (reemax), JaidynReiman
+  Licenças: CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-items-and-game-effects,https://opengameart.org/content/lpc-pointed-hats,https://opengameart.org/content/lpc-expanded-hats-facial-helmets
+
+head/heads/human/female/hurt.png
+  Autores: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/female/slash.png
+  Autores: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/female/walk.png
+  Autores: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/female_elderly/hurt.png
+  Autores: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/female_elderly/slash.png
+  Autores: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/female_elderly/walk.png
+  Autores: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male/hurt.png
+  Autores: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male/slash.png
+  Autores: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male/walk.png
+  Autores: bluecarrot16, Benjamin K. Smith (BenCreating), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male_elderly/hurt.png
+  Autores: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male_elderly/slash.png
+  Autores: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male_elderly/walk.png
+  Autores: Benjamin K. Smith (BenCreating), Eliza Wyatt (ElizaWy), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-revised-elders,https://opengameart.org/content/lpc-character-bases
+
+head/heads/human/male_small/hurt.png
+  Autores: ElizaWy, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY
+  
+
+head/heads/human/male_small/slash.png
+  Autores: ElizaWy, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY
+  
+
+head/heads/human/male_small/walk.png
+  Autores: ElizaWy, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY
+  
+
+legs/armour/plate/male/hurt.png
+  Autores: bluecarrot16, JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/armour/plate/male/slash.png
+  Autores: bluecarrot16, JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/armour/plate/male/walk.png
+  Autores: bluecarrot16, JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/armour/plate/thin/hurt.png
+  Autores: bluecarrot16, JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/armour/plate/thin/slash.png
+  Autores: bluecarrot16, JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/armour/plate/thin/walk.png
+  Autores: bluecarrot16, JaidynReiman, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/pants/male/hurt.png
+  Autores: bluecarrot16, JaidynReiman, ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-pants
+
+legs/pants/male/slash.png
+  Autores: bluecarrot16, JaidynReiman, ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-pants
+
+legs/pants/male/walk.png
+  Autores: bluecarrot16, JaidynReiman, ElizaWy, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-expanded-pants
+
+legs/pants/thin/hurt.png
+  Autores: bluecarrot16, JaidynReiman, ElizaWy, Joe White, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-pants
+
+legs/pants/thin/slash.png
+  Autores: bluecarrot16, JaidynReiman, ElizaWy, Joe White, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-pants
+
+legs/pants/thin/walk.png
+  Autores: bluecarrot16, JaidynReiman, ElizaWy, Joe White, Matthew Krohn (makrohn), Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0, CC-BY-SA 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-pants
+
+legs/shorts/shorts/male/hurt.png
+  Autores: JaidynReiman, ElizaWy, Bluecarrot16, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-pants
+
+legs/shorts/shorts/male/slash.png
+  Autores: JaidynReiman, ElizaWy, Bluecarrot16, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-pants
+
+legs/shorts/shorts/male/walk.png
+  Autores: JaidynReiman, ElizaWy, Bluecarrot16, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, GPL 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-pants
+
+legs/skirts/plain/thin/hurt.png
+  Autores: bluecarrot16, Pierre Vigier (pvigier), Johannes Sjölund (wulax), Ahmad3366, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/skirts/plain/thin/slash.png
+  Autores: bluecarrot16, Pierre Vigier (pvigier), Johannes Sjölund (wulax), Ahmad3366, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+legs/skirts/plain/thin/walk.png
+  Autores: bluecarrot16, Pierre Vigier (pvigier), Johannes Sjölund (wulax), Ahmad3366, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+torso/aprons/apron/male/hurt/white.png
+  Autores: Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-aprons
+
+torso/aprons/apron/male/slash/white.png
+  Autores: Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-aprons
+
+torso/aprons/apron/male/walk/white.png
+  Autores: Nila122
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 2.0, GPL 3.0
+  https://opengameart.org/content/lpc-aprons
+
+torso/aprons/apron_full/female/hurt/white.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: OGA-BY 3.0, GPL 3.0
+  http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/apron_full/female/slash/white.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: OGA-BY 3.0, GPL 3.0
+  http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/apron_full/female/walk/white.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: OGA-BY 3.0, GPL 3.0
+  http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/apron_half/female/hurt/white.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: OGA-BY 3.0, GPL 3.0
+  http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/apron_half/female/slash/white.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: OGA-BY 3.0, GPL 3.0
+  http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/apron_half/female/walk/white.png
+  Autores: ElizaWy, bluecarrot16
+  Licenças: OGA-BY 3.0, GPL 3.0
+  http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/overalls/male/hurt.png
+  Autores: ElizaWy, bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/overalls/male/slash.png
+  Autores: ElizaWy, bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/overalls/male/walk.png
+  Autores: ElizaWy, bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates
+
+torso/aprons/suspenders/male/hurt.png
+  Autores: ElizaWy, JaidynReiman
+  Licenças: OGA-BY 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+torso/aprons/suspenders/male/slash.png
+  Autores: ElizaWy, JaidynReiman
+  Licenças: OGA-BY 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+torso/aprons/suspenders/male/walk.png
+  Autores: ElizaWy, JaidynReiman
+  Licenças: OGA-BY 3.0
+  https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more
+
+torso/armour/leather/female/hurt.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+
+torso/armour/leather/female/slash.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+
+torso/armour/leather/female/walk.png
+  Autores: Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+
+torso/armour/leather/male/hurt.png
+  Autores: Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+
+torso/armour/leather/male/slash.png
+  Autores: Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+
+torso/armour/leather/male/walk.png
+  Autores: Johannes Sjölund (wulax), bluecarrot16, JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-expanded-armor
+
+torso/armour/plate/female/hurt.png
+  Autores: JaidynReiman, bluecarrot16, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+torso/armour/plate/female/slash.png
+  Autores: JaidynReiman, bluecarrot16, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+torso/armour/plate/female/walk.png
+  Autores: JaidynReiman, bluecarrot16, Michael Whitlock (bigbeargames), Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+torso/armour/plate/male/hurt.png
+  Autores: Napsio (Vitruvian Studio), JaidynReiman, bluecarrot16, Michael Whitlock (bigbeargames), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women
+
+torso/armour/plate/male/slash.png
+  Autores: Napsio (Vitruvian Studio), JaidynReiman, bluecarrot16, Michael Whitlock (bigbeargames), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women
+
+torso/armour/plate/male/walk.png
+  Autores: Napsio (Vitruvian Studio), JaidynReiman, bluecarrot16, Michael Whitlock (bigbeargames), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women
+
+torso/chainmail/male/hurt.png
+  Autores: Johannes Sjölund (wulax), Napsio (Vitruvian Studio), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+torso/chainmail/male/slash.png
+  Autores: Johannes Sjölund (wulax), Napsio (Vitruvian Studio), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+torso/chainmail/male/walk.png
+  Autores: Johannes Sjölund (wulax), Napsio (Vitruvian Studio), JaidynReiman
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+torso/clothes/blouse/female/hurt/white.png
+  Autores: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/blouse/female/slash/white.png
+  Autores: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/blouse/female/walk/white.png
+  Autores: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/blouse_longsleeve/female/hurt/white.png
+  Autores: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/blouse_longsleeve/female/slash/white.png
+  Autores: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/blouse_longsleeve/female/walk/white.png
+  Autores: bluecarrot16, ElizaWy, Lanea Zimmerman (Sharm)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/corset/female/hurt/white.png
+  Autores: ElizaWy, Nila122
+  Licenças: OGA-SA 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/corset/female/slash/white.png
+  Autores: ElizaWy, Nila122
+  Licenças: OGA-SA 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/corset/female/walk/white.png
+  Autores: ElizaWy, Nila122
+  Licenças: OGA-SA 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-clothes-and-hair,https://opengameart.org/content/lpc-7-womens-shirts
+
+torso/clothes/longsleeve/longsleeve/female/hurt.png
+  Autores: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/longsleeve/longsleeve/female/slash.png
+  Autores: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/longsleeve/longsleeve/female/walk.png
+  Autores: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,https://opengameart.org/content/lpc-7-womens-shirts,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/longsleeve/longsleeve/male/hurt.png
+  Autores: JaidynReiman, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/longsleeve/longsleeve/male/slash.png
+  Autores: JaidynReiman, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/longsleeve/longsleeve/male/walk.png
+  Autores: JaidynReiman, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates,https://opengameart.org/content/lpc-revised-character-basics,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/robe/female/hurt/white.png
+  Autores: Luke Mehl
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/female-mage-clothing-set
+
+torso/clothes/robe/female/slash/white.png
+  Autores: Luke Mehl
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/female-mage-clothing-set
+
+torso/clothes/robe/female/walk/white.png
+  Autores: Luke Mehl
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/female-mage-clothing-set
+
+torso/clothes/shortsleeve/shortsleeve/male/hurt.png
+  Autores: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,http://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/shortsleeve/shortsleeve/male/slash.png
+  Autores: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,http://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/shortsleeve/shortsleeve/male/walk.png
+  Autores: bluecarrot16, ElizaWy, JaidynReiman, Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles,http://opengameart.org/content/lpc-revised-character-basics,http://opengameart.org/content/lpc-clothing-updates,https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing,https://opengameart.org/content/lpc-expanded-sit-run-jump-more,https://opengameart.org/content/lpc-expanded-simple-shirts
+
+torso/clothes/sleeveless/sleeveless/female/hurt/white.png
+  Autores: ElizaWy, JaidynReiman, Matthew Krohn (makrohn), Marcel van de Steeg (MadMarcel), Stephen Challener (Redshrike), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-7-womens-shirts,http://opengameart.org/content/lpc-clothing-updates
+
+torso/clothes/sleeveless/sleeveless/female/slash/white.png
+  Autores: ElizaWy, JaidynReiman, Matthew Krohn (makrohn), Marcel van de Steeg (MadMarcel), Stephen Challener (Redshrike), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-7-womens-shirts,http://opengameart.org/content/lpc-clothing-updates
+
+torso/clothes/sleeveless/sleeveless/female/walk/white.png
+  Autores: ElizaWy, JaidynReiman, Matthew Krohn (makrohn), Marcel van de Steeg (MadMarcel), Stephen Challener (Redshrike), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/lpc-7-womens-shirts,http://opengameart.org/content/lpc-clothing-updates
+
+torso/clothes/sleeveless/sleeveless/male/hurt/white.png
+  Autores: bluecarrot16, Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), Nila122, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-pirates
+
+torso/clothes/sleeveless/sleeveless/male/slash/white.png
+  Autores: bluecarrot16, Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), Nila122, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-pirates
+
+torso/clothes/sleeveless/sleeveless/male/walk/white.png
+  Autores: bluecarrot16, Matthew Krohn (makrohn), JaidynReiman, Marcel van de Steeg (MadMarcel), Nila122, Johannes Sjölund (wulax), Stephen Challener (Redshrike)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-female-orcogregoblintroll-base-walkcycle,https://opengameart.org/content/lpc-curly-hair-elven-ears-white-cape-with-blue-trim-and-more,https://opengameart.org/content/more-lpc-clothes-and-hair,https://opengameart.org/content/lpc-pirates
+
+torso/clothes/vest/male/hurt/white.png
+  Autores: bluecarrot16, Thane Brimhall (pennomi), laetissima, Stephen Challener (Redshrike), Johannes Sjölund (wulax)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-2-characters,https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-pirates
+
+torso/clothes/vest/male/slash/white.png
+  Autores: bluecarrot16, Thane Brimhall (pennomi), laetissima, Stephen Challener (Redshrike), Johannes Sjölund (wulax)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-2-characters,https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-pirates
+
+torso/clothes/vest/male/walk/white.png
+  Autores: bluecarrot16, Thane Brimhall (pennomi), laetissima, Stephen Challener (Redshrike), Johannes Sjölund (wulax)
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-2-characters,https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-pirates
+
+torso/jacket/collared/male/hurt/white.png
+  Autores: bluecarrot16
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-pirates
+
+torso/jacket/collared/male/slash/white.png
+  Autores: bluecarrot16
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-pirates
+
+torso/jacket/collared/male/walk/white.png
+  Autores: bluecarrot16
+  Licenças: CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-gentleman,https://opengameart.org/content/lpc-pirates
+
+torso/jacket/tabard/female/hurt/white.png
+  Autores: JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+torso/jacket/tabard/female/slash/white.png
+  Autores: JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+torso/jacket/tabard/female/walk/white.png
+  Autores: JaidynReiman, Matthew Krohn (makrohn), Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-combat-armor-for-women,http://opengameart.org/content/lpc-clothing-updates
+
+torso/jacket/tabard/male/hurt/white.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+
+torso/jacket/tabard/male/slash/white.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+
+torso/jacket/tabard/male/walk/white.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,http://opengameart.org/content/lpc-clothing-updates
+
+torso/waist/belt_leather/female/hurt.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-pirates
+
+torso/waist/belt_leather/female/slash.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-pirates
+
+torso/waist/belt_leather/female/walk.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-pirates
+
+torso/waist/belt_leather/male/hurt.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-pirates
+
+torso/waist/belt_leather/male/slash.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-pirates
+
+torso/waist/belt_leather/male/walk.png
+  Autores: bluecarrot16, Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-combat-armor-for-women,https://opengameart.org/content/lpc-pirates
+
+torso/waist/belt_robe/female/hurt.png
+  Autores: Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+torso/waist/belt_robe/female/slash.png
+  Autores: Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
+
+torso/waist/belt_robe/female/walk.png
+  Autores: Johannes Sjölund (wulax), Matthew Krohn (makrohn)
+  Licenças: OGA-BY 3.0, CC-BY-SA 3.0, GPL 3.0
+  https://opengameart.org/content/lpc-medieval-fantasy-character-sprites
