@@ -351,16 +351,16 @@
    "escala": 1.5
   },
   "daruun": {
-   "arquivo": "../cima/folha_daruun.webp",
-   "quadroL": 128,
-   "quadroA": 128,
-   "origemY": 0.9688,
-   "colunas": 13,
+   "arquivo": "folha_daruun.webp",
+   "quadroL": 288,
+   "quadroA": 192,
+   "origemY": 0.9583,
+   "colunas": 12,
    "andar": 8,
+   "inicioAndar": 1,
    "linhas": 4,
    "passo": 0,
-   "lpc": true,
-   "escala": 1.5
+   "lpc": true
   },
   "myrka": {
    "arquivo": "folha_myrka.webp",
