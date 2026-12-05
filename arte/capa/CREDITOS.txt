@@ -1,0 +1,3 @@
+Kit "capa": arte pintada pelo Grok (lotes capa-1 e capa-2, issue #46 de lucasinvest/ilenaris), a partir da capa do jogo.
+As casas de madeira de Qenka são montadas por scripts/kit_capa.py com as peças do lote 1.
+O que não está nesta pasta vem do kit "lpc" (LPC Revised, OGA-BY 3.0; veja ../lpc/CREDITOS_LPC_CENARIO.txt).

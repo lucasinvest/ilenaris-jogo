@@ -1,0 +1,1089 @@
+{
+ "versao": "capa-2",
+ "pxPorMetro": 64,
+ "ladoChao": 64,
+ "objetos": {
+  "arvore": {
+   "arquivo": "obj_arvore.webp",
+   "origemX": 0.3333,
+   "origemY": 0.8734
+  },
+  "pinheiro": {
+   "arquivo": "../lpc/obj_pinheiro.webp",
+   "origemX": 0.5,
+   "origemY": 0.9044
+  },
+  "betula": {
+   "arquivo": "../lpc/obj_betula.webp",
+   "origemX": 0.5,
+   "origemY": 0.9183
+  },
+  "barril": {
+   "arquivo": "obj_barril.webp",
+   "origemX": 0.4571,
+   "origemY": 0.8323
+  },
+  "mesa_redonda": {
+   "arquivo": "obj_mesa_redonda.webp",
+   "origemX": 0.4364,
+   "origemY": 0.8548
+  },
+  "cama": {
+   "arquivo": "obj_cama.webp",
+   "origemX": 0.384,
+   "origemY": 0.6304
+  },
+  "bau": {
+   "arquivo": "obj_bau.webp",
+   "origemX": 0.4364,
+   "origemY": 0.8033
+  },
+  "lareira": {
+   "arquivo": "obj_lareira.webp",
+   "origemX": 0.4085,
+   "origemY": 0.8328
+  },
+  "escada_sobe": {
+   "arquivo": "../lpc/obj_escada_sobe.webp",
+   "origemX": 0.5,
+   "origemY": 0.9353
+  },
+  "estante": {
+   "arquivo": "obj_estante.webp",
+   "origemX": 0.3769,
+   "origemY": 0.8093
+  },
+  "mesa": {
+   "arquivo": "obj_mesa.webp",
+   "origemX": 0.4364,
+   "origemY": 0.8036
+  },
+  "bigorna": {
+   "arquivo": "obj_bigorna.webp",
+   "origemX": 0.4068,
+   "origemY": 0.7832
+  },
+  "caixas": {
+   "arquivo": "obj_caixas.webp",
+   "origemX": 0.4068,
+   "origemY": 0.7978
+  },
+  "arbusto": {
+   "arquivo": "../lpc/obj_arbusto.webp",
+   "origemX": 0.5,
+   "origemY": 0.808
+  },
+  "flores": {
+   "arquivo": "obj_flores.webp",
+   "origemX": 0.4528,
+   "origemY": 0.82
+  },
+  "flor_mai": {
+   "arquivo": "../lpc/obj_flor_mai.webp",
+   "origemX": 0.5,
+   "origemY": 0.7257
+  },
+  "cogumelos": {
+   "arquivo": "../lpc/obj_cogumelos.webp",
+   "origemX": 0.5,
+   "origemY": 0.7496
+  },
+  "rochedo": {
+   "arquivo": "obj_rochedo.webp",
+   "origemX": 0.3967,
+   "origemY": 0.6212
+  },
+  "pedregulho": {
+   "arquivo": "obj_pedregulho.webp",
+   "origemX": 0.4507,
+   "origemY": 0.7782
+  },
+  "pedra": {
+   "arquivo": "obj_pedra.webp",
+   "origemX": 0.4486,
+   "origemY": 0.82
+  },
+  "toco": {
+   "arquivo": "../lpc/obj_toco.webp",
+   "origemX": 0.5,
+   "origemY": 0.8142
+  },
+  "palicada_h": {
+   "arquivo": "obj_palicada_h.webp",
+   "origemX": 0.5,
+   "origemY": 0.88
+  },
+  "palicada_v": {
+   "arquivo": "obj_palicada_v.webp",
+   "origemX": 0.5,
+   "origemY": 0.8971
+  },
+  "cerca_h": {
+   "arquivo": "../lpc/obj_cerca_h.webp",
+   "origemX": 0.5,
+   "origemY": 0.7696
+  },
+  "cerca_v": {
+   "arquivo": "../lpc/obj_cerca_v.webp",
+   "origemX": 0.5,
+   "origemY": 0.82
+  },
+  "poste_portao": {
+   "arquivo": "../lpc/obj_poste_portao.webp",
+   "origemX": 0.5,
+   "origemY": 0.82
+  },
+  "parede_h": {
+   "arquivo": "obj_parede_h.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_v": {
+   "arquivo": "obj_parede_v.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_janela": {
+   "arquivo": "obj_parede_janela.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_h_sul": {
+   "arquivo": "obj_parede_h_sul.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_v_sul": {
+   "arquivo": "obj_parede_v_sul.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_janela_sul": {
+   "arquivo": "obj_parede_janela_sul.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_porta_sul": {
+   "arquivo": "obj_parede_porta_sul.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_porta": {
+   "arquivo": "obj_parede_porta.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "banco": {
+   "arquivo": "obj_banco.webp",
+   "origemX": 0.5,
+   "origemY": 0.82
+  },
+  "tora": {
+   "arquivo": "obj_tora.webp",
+   "origemX": 0.4138,
+   "origemY": 0.82
+  },
+  "pedra_2": {
+   "arquivo": "obj_pedra_2.webp",
+   "origemX": 0.4848,
+   "origemY": 0.82
+  },
+  "pedra_3": {
+   "arquivo": "obj_pedra_3.webp",
+   "origemX": 0.3934,
+   "origemY": 0.8219
+  },
+  "flores_2": {
+   "arquivo": "obj_flores_2.webp",
+   "origemX": 0.4615,
+   "origemY": 0.82
+  },
+  "flores_3": {
+   "arquivo": "obj_flores_3.webp",
+   "origemX": 0.4571,
+   "origemY": 0.82
+  },
+  "pedrinhas": {
+   "arquivo": "obj_pedrinhas.webp",
+   "origemX": 0.4948,
+   "origemY": 0.82
+  },
+  "pedrinhas_2": {
+   "arquivo": "obj_pedrinhas_2.webp",
+   "origemX": 0.5,
+   "origemY": 0.82
+  },
+  "altar": {
+   "arquivo": "obj_altar.webp",
+   "origemX": 0.3556,
+   "origemY": 0.9029
+  },
+  "altar_2": {
+   "arquivo": "obj_altar_2.webp",
+   "origemX": 0.3556,
+   "origemY": 0.9029
+  },
+  "altar_3": {
+   "arquivo": "obj_altar_3.webp",
+   "origemX": 0.3556,
+   "origemY": 0.9029
+  },
+  "estatua": {
+   "arquivo": "obj_estatua.webp",
+   "origemX": 0.3057,
+   "origemY": 0.8351
+  },
+  "portao": {
+   "arquivo": "obj_portao.webp",
+   "origemX": 0.3967,
+   "origemY": 0.7891
+  },
+  "forja": {
+   "arquivo": "obj_forja.webp",
+   "origemX": 0.4085,
+   "origemY": 0.8328
+  },
+  "lareira_casa": {
+   "arquivo": "obj_lareira_casa.webp",
+   "origemX": 0.4,
+   "origemY": 0.8105
+  },
+  "cadeira": {
+   "arquivo": "obj_cadeira.webp",
+   "origemX": 0.4848,
+   "origemY": 0.8338
+  },
+  "poco": {
+   "arquivo": "obj_poco.webp",
+   "origemX": 0.349,
+   "origemY": 0.8018
+  },
+  "barco": {
+   "arquivo": "obj_barco.webp",
+   "origemX": 0.4431,
+   "origemY": 0.8051
+  },
+  "rede_pesca": {
+   "arquivo": "obj_rede_pesca.webp",
+   "origemX": 0.4138,
+   "origemY": 0.8906
+  },
+  "parede_v_esq": {
+   "arquivo": "obj_parede_v_esq.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  },
+  "parede_v_dir": {
+   "arquivo": "obj_parede_v_dir.webp",
+   "origemX": 0.5,
+   "origemY": 1.0
+  }
+ },
+ "folhas": {
+  "retornado": {
+   "arquivo": "folha_retornado.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "orvash": {
+   "arquivo": "folha_orvash.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "venmai": {
+   "arquivo": "folha_venmai.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "dunvash": {
+   "arquivo": "folha_dunvash.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "haevel": {
+   "arquivo": "../cima/folha_haevel.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 0.9688,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "daruun": {
+   "arquivo": "../cima/folha_daruun.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 0.9688,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "myrka": {
+   "arquivo": "folha_myrka.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "thalka": {
+   "arquivo": "folha_thalka.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "thalen": {
+   "arquivo": "../cima/folha_thalen.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 1.0,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "ariven": {
+   "arquivo": "../cima/folha_ariven.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 0.9844,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "zharen": {
+   "arquivo": "../cima/folha_zharen.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 0.9688,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "ruven": {
+   "arquivo": "../cima/folha_ruven.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 0.9688,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "korven": {
+   "arquivo": "../cima/folha_korven.webp",
+   "quadroL": 128,
+   "quadroA": 128,
+   "origemY": 0.9844,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "oraculo": {
+   "arquivo": "../cima/folha_oraculo.webp",
+   "quadroL": 142,
+   "quadroA": 142,
+   "origemY": 0.9718,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 48.0
+  },
+  "ratazana": {
+   "arquivo": "folha_ratazana.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "ratazana_esgoto": {
+   "arquivo": "folha_ratazana_esgoto.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "javali": {
+   "arquivo": "folha_javali.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "lobo_ven": {
+   "arquivo": "folha_lobo_ven.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "serpente_lun": {
+   "arquivo": "folha_serpente_lun.webp",
+   "quadroL": 192,
+   "quadroA": 128,
+   "origemY": 0.9583,
+   "colunas": 12,
+   "andar": 8,
+   "inicioAndar": 1,
+   "linhas": 4,
+   "passo": 0,
+   "lpc": true
+  },
+  "kobrun": {
+   "arquivo": "../cima/folha_kobrun.webp",
+   "quadroL": 108,
+   "quadroA": 108,
+   "origemY": 0.9722,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 48.0
+  },
+  "kobrun_xama": {
+   "arquivo": "../cima/folha_kobrun_xama.webp",
+   "quadroL": 116,
+   "quadroA": 116,
+   "origemY": 0.9741,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 48.0
+  },
+  "kobrun_saqueador": {
+   "arquivo": "../cima/folha_kobrun_saqueador.webp",
+   "quadroL": 202,
+   "quadroA": 202,
+   "origemY": 0.9703,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 48.0
+  },
+  "kaesh": {
+   "arquivo": "../cima/folha_kaesh.webp",
+   "quadroL": 130,
+   "quadroA": 130,
+   "origemY": 0.9692,
+   "colunas": 13,
+   "andar": 8,
+   "linhas": 4,
+   "passo": 48.0
+  }
+ },
+ "corpos": {
+  "retornado": {
+   "arquivo": "../cima/corpo_retornado.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "orvash": {
+   "arquivo": "../cima/corpo_orvash.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "venmai": {
+   "arquivo": "../cima/corpo_venmai.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "dunvash": {
+   "arquivo": "../cima/corpo_dunvash.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "haevel": {
+   "arquivo": "../cima/corpo_haevel.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "daruun": {
+   "arquivo": "../cima/corpo_daruun.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "myrka": {
+   "arquivo": "../cima/corpo_myrka.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "thalka": {
+   "arquivo": "../cima/corpo_thalka.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "thalen": {
+   "arquivo": "../cima/corpo_thalen.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "ariven": {
+   "arquivo": "../cima/corpo_ariven.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "zharen": {
+   "arquivo": "../cima/corpo_zharen.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "ruven": {
+   "arquivo": "../cima/corpo_ruven.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "korven": {
+   "arquivo": "../cima/corpo_korven.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "oraculo": {
+   "arquivo": "../cima/corpo_oraculo.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "ratazana": {
+   "arquivo": "../cima/corpo_ratazana.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "ratazana_esgoto": {
+   "arquivo": "../cima/corpo_ratazana_esgoto.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "javali": {
+   "arquivo": "../cima/corpo_javali.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "lobo_ven": {
+   "arquivo": "../cima/corpo_lobo_ven.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "serpente_lun": {
+   "arquivo": "../cima/corpo_serpente_lun.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "kobrun": {
+   "arquivo": "../cima/corpo_kobrun.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "kobrun_xama": {
+   "arquivo": "../cima/corpo_kobrun_xama.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "kobrun_saqueador": {
+   "arquivo": "../cima/corpo_kobrun_saqueador.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "kaesh": {
+   "arquivo": "../cima/corpo_kaesh.webp",
+   "origemX": 0.5,
+   "origemY": 0.75
+  },
+  "roupa_simples_m": {
+   "arquivo": "../cima/corpo_roupa_simples_m.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_simples_f": {
+   "arquivo": "../cima/corpo_roupa_simples_f.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_thalen_m": {
+   "arquivo": "../cima/corpo_roupa_thalen_m.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_thalen_f": {
+   "arquivo": "../cima/corpo_roupa_thalen_f.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_ruven_m": {
+   "arquivo": "../cima/corpo_roupa_ruven_m.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_ruven_f": {
+   "arquivo": "../cima/corpo_roupa_ruven_f.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_zharen_m": {
+   "arquivo": "../cima/corpo_roupa_zharen_m.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_zharen_f": {
+   "arquivo": "../cima/corpo_roupa_zharen_f.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_venkor_m": {
+   "arquivo": "../cima/corpo_roupa_venkor_m.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_venkor_f": {
+   "arquivo": "../cima/corpo_roupa_venkor_f.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_ariven_m": {
+   "arquivo": "../cima/corpo_roupa_ariven_m.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_ariven_f": {
+   "arquivo": "../cima/corpo_roupa_ariven_f.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_guerreiro": {
+   "arquivo": "../cima/corpo_roupa_guerreiro.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_alquimista": {
+   "arquivo": "../cima/corpo_roupa_alquimista.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_anciao": {
+   "arquivo": "../cima/corpo_roupa_anciao.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_estivador": {
+   "arquivo": "../cima/corpo_roupa_estivador.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_armeiro": {
+   "arquivo": "../cima/corpo_roupa_armeiro.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_cozinheira": {
+   "arquivo": "../cima/corpo_roupa_cozinheira.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_lenhador": {
+   "arquivo": "../cima/corpo_roupa_lenhador.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_avo": {
+   "arquivo": "../cima/corpo_roupa_avo.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_viuva": {
+   "arquivo": "../cima/corpo_roupa_viuva.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_cuca": {
+   "arquivo": "../cima/corpo_roupa_cuca.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_bardo": {
+   "arquivo": "../cima/corpo_roupa_bardo.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_guarda": {
+   "arquivo": "../cima/corpo_roupa_guarda.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_mago": {
+   "arquivo": "../cima/corpo_roupa_mago.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_andarilha": {
+   "arquivo": "../cima/corpo_roupa_andarilha.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_mercadora": {
+   "arquivo": "../cima/corpo_roupa_mercadora.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_aprendiz": {
+   "arquivo": "../cima/corpo_roupa_aprendiz.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_menino": {
+   "arquivo": "../cima/corpo_roupa_menino.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_rainha": {
+   "arquivo": "../cima/corpo_roupa_rainha.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  },
+  "roupa_pescador": {
+   "arquivo": "../cima/corpo_roupa_pescador.webp",
+   "origemX": 0.5,
+   "origemY": 0.8
+  }
+ },
+ "chao": {
+  "grama": {
+   "arquivo": "chao_grama.webp",
+   "grade": 4
+  },
+  "terra": {
+   "arquivo": "chao_terra.webp",
+   "grade": 4
+  },
+  "areia": {
+   "arquivo": "chao_areia.webp",
+   "grade": 4
+  },
+  "mato": {
+   "arquivo": "chao_mato.webp",
+   "grade": 4
+  },
+  "madeira": {
+   "arquivo": "chao_madeira.webp",
+   "grade": 1
+  },
+  "caverna": {
+   "arquivo": "../lpc/chao_caverna.webp",
+   "grade": 4
+  },
+  "praca": {
+   "arquivo": "chao_praca.webp",
+   "grade": 4
+  },
+  "templo": {
+   "arquivo": "chao_templo.webp",
+   "grade": 4
+  }
+ },
+ "planos": {
+  "escada_desce": "../lpc/plano_escada_desce.webp"
+ },
+ "fachadas": {
+  "casa_prova": {
+   "arquivo": "../lpc/fachada_casa_prova.webp",
+   "origemX": 0.5,
+   "origemY": 1.0,
+   "losango": 448
+  },
+  "templo": {
+   "arquivo": "fachada_templo.webp",
+   "origemX": 0.398,
+   "origemY": 0.9167,
+   "losango": 480
+  },
+  "loja": {
+   "arquivo": "fachada_loja.webp",
+   "origemX": 0.4911,
+   "origemY": 1.0,
+   "losango": 768
+  },
+  "ferreiro": {
+   "arquivo": "fachada_ferreiro.webp",
+   "origemX": 0.4911,
+   "origemY": 1.0,
+   "losango": 768
+  },
+  "deposito": {
+   "arquivo": "fachada_deposito.webp",
+   "origemX": 0.4911,
+   "origemY": 1.0,
+   "losango": 768
+  },
+  "casa1": {
+   "arquivo": "fachada_casa1.webp",
+   "origemX": 0.4911,
+   "origemY": 1.0,
+   "losango": 672
+  },
+  "casa2": {
+   "arquivo": "fachada_casa2.webp",
+   "origemX": 0.4867,
+   "origemY": 1.0,
+   "losango": 576
+  },
+  "casa_madeira": {
+   "arquivo": "fachada_casa_madeira.webp",
+   "origemX": 0.3957,
+   "origemY": 0.9197,
+   "losango": 480
+  },
+  "casa_palha": {
+   "arquivo": "fachada_casa_palha.webp",
+   "origemX": 0.3793,
+   "origemY": 0.9215,
+   "losango": 384
+  }
+ },
+ "texturas": {},
+ "agua": [
+  "agua_1.webp",
+  "agua_2.webp",
+  "agua_3.webp"
+ ],
+ "roupas": {
+  "roupa_simples_m": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_simples_f": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_thalen_m": {
+   "classe": "thalen",
+   "sexo": "m"
+  },
+  "roupa_thalen_f": {
+   "classe": "thalen",
+   "sexo": "f"
+  },
+  "roupa_ruven_m": {
+   "classe": "ruven",
+   "sexo": "m"
+  },
+  "roupa_ruven_f": {
+   "classe": "ruven",
+   "sexo": "f"
+  },
+  "roupa_zharen_m": {
+   "classe": "zharen",
+   "sexo": "m"
+  },
+  "roupa_zharen_f": {
+   "classe": "zharen",
+   "sexo": "f"
+  },
+  "roupa_venkor_m": {
+   "classe": "venkor",
+   "sexo": "m"
+  },
+  "roupa_venkor_f": {
+   "classe": "venkor",
+   "sexo": "f"
+  },
+  "roupa_ariven_m": {
+   "classe": "ariven",
+   "sexo": "m"
+  },
+  "roupa_ariven_f": {
+   "classe": "ariven",
+   "sexo": "f"
+  },
+  "roupa_guerreiro": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_alquimista": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_anciao": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_estivador": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_armeiro": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_cozinheira": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_lenhador": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_avo": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_viuva": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_cuca": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_bardo": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_guarda": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_mago": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_andarilha": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_mercadora": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_aprendiz": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_menino": {
+   "classe": null,
+   "sexo": "m"
+  },
+  "roupa_rainha": {
+   "classe": null,
+   "sexo": "f"
+  },
+  "roupa_pescador": {
+   "classe": null,
+   "sexo": "m"
+  }
+ },
+ "icones": {
+  "bolsa": "../cima/icone_bolsa.webp",
+  "botas_couro": "../cima/icone_botas_couro.webp",
+  "calca_couro": "../cima/icone_calca_couro.webp",
+  "capuz_couro": "../cima/icone_capuz_couro.webp",
+  "carne_ratazana": "../cima/icone_carne_ratazana.webp",
+  "clava_madeira": "../cima/icone_clava_madeira.webp",
+  "corda": "../cima/icone_corda.webp",
+  "couro_javali": "../cima/icone_couro_javali.webp",
+  "dente_kobrun": "../cima/icone_dente_kobrun.webp",
+  "escama_serpente": "../cima/icone_escama_serpente.webp",
+  "escudo_tabuas": "../cima/icone_escudo_tabuas.webp",
+  "escudo_teste": "../cima/icone_escudo_teste.webp",
+  "espada_curta": "../cima/icone_espada_curta.webp",
+  "faixas_treino": "../cima/icone_faixas_treino.webp",
+  "flor_mai": "../cima/icone_flor_mai.webp",
+  "kaqen": "../cima/icone_kaqen.webp",
+  "lanca_caca": "../cima/icone_lanca_caca.webp",
+  "machadinha": "../cima/icone_machadinha.webp",
+  "magia_ari": "../cima/icone_magia_ari.webp",
+  "magia_ari_oth": "../cima/icone_magia_ari_oth.webp",
+  "magia_ari_vash": "../cima/icone_magia_ari_vash.webp",
+  "magia_kor_vash": "../cima/icone_magia_kor_vash.webp",
+  "magia_mai_qen": "../cima/icone_magia_mai_qen.webp",
+  "magia_ruun_ven": "../cima/icone_magia_ruun_ven.webp",
+  "magia_ruv_kor": "../cima/icone_magia_ruv_kor.webp",
+  "magia_ruv_nym": "../cima/icone_magia_ruv_nym.webp",
+  "magia_ruv_ven": "../cima/icone_magia_ruv_ven.webp",
+  "magia_thal_oth": "../cima/icone_magia_thal_oth.webp",
+  "magia_thal_sae": "../cima/icone_magia_thal_sae.webp",
+  "magia_zhar_nym": "../cima/icone_magia_zhar_nym.webp",
+  "magia_zhar_vash": "../cima/icone_magia_zhar_vash.webp",
+  "magia_zhar_ven_oth": "../cima/icone_magia_zhar_ven_oth.webp",
+  "mochila_couro": "../cima/icone_mochila_couro.webp",
+  "pa": "../cima/icone_pa.webp",
+  "pagina_solta": "../cima/icone_pagina_solta.webp",
+  "pao": "../cima/icone_pao.webp",
+  "pedra_vazia": "../cima/icone_pedra_vazia.webp",
+  "pele_lobo": "../cima/icone_pele_lobo.webp",
+  "pelo_cinzento": "../cima/icone_pelo_cinzento.webp",
+  "pocao_vida": "../cima/icone_pocao_vida.webp",
+  "presa_javali": "../cima/icone_presa_javali.webp",
+  "rabo_kaesh": "../cima/icone_rabo_kaesh.webp",
+  "roupa_linho": "../cima/icone_roupa_linho.webp",
+  "selo_cura": "../cima/icone_selo_cura.webp",
+  "selo_trovao": "../cima/icone_selo_trovao.webp",
+  "tonico_mai": "../cima/icone_tonico_mai.webp"
+ },
+ "aguaGrade": 4
+}

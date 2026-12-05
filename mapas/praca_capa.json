@@ -1,0 +1,791 @@
+{
+ "formato": "ilenaris-mapa",
+ "versao": 1,
+ "nome": "Praça da capa",
+ "inicio": {
+  "x": 19,
+  "y": 9,
+  "z": 0
+ },
+ "marco": {
+  "x": 19,
+  "y": 9,
+  "z": 0
+ },
+ "pontos": {
+  "chegada": {
+   "x": 19,
+   "y": 9,
+   "z": 0
+  }
+ },
+ "regioes": [
+  {
+   "nome": "Praça da capa",
+   "z": 0,
+   "x0": 0,
+   "y0": 0,
+   "x1": 33,
+   "y1": 20
+  }
+ ],
+ "npcs": [],
+ "criaturas": [
+  {
+   "criatura": "ratazana",
+   "x": 22,
+   "y": 8,
+   "z": 0
+  }
+ ],
+ "andares": [
+  {
+   "nome": "Superfície",
+   "largura": 34,
+   "altura": 21,
+   "escuro": false,
+   "chao": [
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggttggggggggggggg",
+    "ggggggggggggTTTTTggttggggggggggggg",
+    "ggggggggggggTTTTTggttggggggggggggg",
+    "gggggggggggpTTTTTpgttggggggggggggg",
+    "gggggggmmmmppppppptttgmmmmmggggggg",
+    "gggggggmmmmppppppptttgmmmmmggggggg",
+    "gggggggmmmmpppppppgttgmmmmmggggggg",
+    "gggggggmmmmpppppppgttgmmmmmggggggg",
+    "ggggggggtggpppppppgttgggtggggggggg",
+    "gggggggggggggggggggttggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggggggggggg"
+   ],
+   "protecao": [
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000",
+    "0000000000000000000000000000000000"
+   ],
+   "telhado": {
+    "grupos": [
+     "templo",
+     "casa_palha",
+     "casa_madeira"
+    ],
+    "linhas": [
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     "............00000.................",
+     "............00000.................",
+     "............00000.................",
+     ".......1111...........22222.......",
+     ".......1111...........22222.......",
+     ".......1111...........22222.......",
+     ".......1111...........22222.......",
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     "..................................",
+     ".................................."
+    ]
+   },
+   "objetos": [
+    {
+     "x": 0,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 1,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 2,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 3,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 4,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 5,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 6,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 7,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 8,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 9,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 10,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 18,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 19,
+     "y": 5,
+     "tipo": "portao",
+     "bloqueia": true,
+     "texto": "O portão da vila, fechado.",
+     "largura": 2
+    },
+    {
+     "x": 21,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 22,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 23,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 24,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 25,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 26,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 27,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 28,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 29,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 30,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 31,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 32,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 33,
+     "y": 5,
+     "tipo": "palicada",
+     "bloqueia": true,
+     "texto": "A paliçada da vila. As estacas foram afiadas à mão."
+    },
+    {
+     "x": 7,
+     "y": 7,
+     "tipo": "arvore",
+     "bloqueia": true,
+     "texto": "Uma árvore de copa redonda."
+    },
+    {
+     "x": 10,
+     "y": 7,
+     "tipo": "pedra",
+     "bloqueia": true
+    },
+    {
+     "x": 12,
+     "y": 7,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 13,
+     "y": 7,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 14,
+     "y": 7,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 15,
+     "y": 7,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 16,
+     "y": 7,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 22,
+     "y": 7,
+     "tipo": "pedregulho",
+     "bloqueia": true,
+     "texto": "Uma pedra com musgo em cima.",
+     "largura": 2
+    },
+    {
+     "x": 12,
+     "y": 8,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 16,
+     "y": 8,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 17,
+     "y": 8,
+     "tipo": "flores",
+     "bloqueia": false
+    },
+    {
+     "x": 25,
+     "y": 8,
+     "tipo": "rochedo",
+     "bloqueia": true,
+     "texto": "Uma rocha grande, coberta de musgo.",
+     "largura": 2,
+     "fundo": 2
+    },
+    {
+     "x": 12,
+     "y": 9,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 13,
+     "y": 9,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 14,
+     "y": 9,
+     "tipo": "parede",
+     "bloqueia": false,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": true
+    },
+    {
+     "x": 15,
+     "y": 9,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 16,
+     "y": 9,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "O templo de pedra. As colunas são mais velhas que a vila.",
+     "predio": "templo",
+     "porta": false
+    },
+    {
+     "x": 7,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 8,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 9,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 10,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 22,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 23,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 24,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 25,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 26,
+     "y": 10,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 5,
+     "y": 11,
+     "tipo": "flores_3",
+     "bloqueia": false
+    },
+    {
+     "x": 7,
+     "y": 11,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 10,
+     "y": 11,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 22,
+     "y": 11,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 23,
+     "y": 11,
+     "tipo": "bau",
+     "bloqueia": true,
+     "texto": "Um baú de madeira com cantos de ferro."
+    },
+    {
+     "x": 24,
+     "y": 11,
+     "tipo": "banco",
+     "bloqueia": false
+    },
+    {
+     "x": 26,
+     "y": 11,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 7,
+     "y": 12,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 10,
+     "y": 12,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 14,
+     "y": 12,
+     "tipo": "altar",
+     "bloqueia": true,
+     "texto": "Uma chama fria, azul-pálida, queima sem lenha.",
+     "luz": 3
+    },
+    {
+     "x": 16,
+     "y": 12,
+     "tipo": "estatua",
+     "bloqueia": true,
+     "texto": "Uma figura de pedra de capuz. O rosto foi gasto pelo tempo."
+    },
+    {
+     "x": 18,
+     "y": 12,
+     "tipo": "flores_2",
+     "bloqueia": false
+    },
+    {
+     "x": 22,
+     "y": 12,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 23,
+     "y": 12,
+     "tipo": "tora",
+     "bloqueia": true,
+     "texto": "Uma tora com uma machadinha cravada."
+    },
+    {
+     "x": 25,
+     "y": 12,
+     "tipo": "cama",
+     "bloqueia": true,
+     "texto": "Uma cama estreita, com um cobertor claro.",
+     "fundo": 2
+    },
+    {
+     "x": 26,
+     "y": 12,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 7,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 8,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": false,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": true
+    },
+    {
+     "x": 9,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 10,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de pedra com telhado de palha.",
+     "predio": "casa_palha",
+     "porta": false
+    },
+    {
+     "x": 20,
+     "y": 13,
+     "tipo": "pedrinhas",
+     "bloqueia": false
+    },
+    {
+     "x": 22,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 23,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 24,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": false,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": true
+    },
+    {
+     "x": 25,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 26,
+     "y": 13,
+     "tipo": "parede",
+     "bloqueia": true,
+     "texto": "Uma casa de madeira. Lá dentro cheira a lenha.",
+     "predio": "casa_madeira",
+     "porta": false
+    },
+    {
+     "x": 26,
+     "y": 14,
+     "tipo": "flores_3",
+     "bloqueia": false
+    },
+    {
+     "x": 7,
+     "y": 15,
+     "tipo": "pedra_2",
+     "bloqueia": true
+    },
+    {
+     "x": 13,
+     "y": 15,
+     "tipo": "flores_2",
+     "bloqueia": false
+    },
+    {
+     "x": 15,
+     "y": 15,
+     "tipo": "pedrinhas",
+     "bloqueia": false
+    },
+    {
+     "x": 19,
+     "y": 15,
+     "tipo": "pedrinhas_2",
+     "bloqueia": false
+    },
+    {
+     "x": 21,
+     "y": 15,
+     "tipo": "flores",
+     "bloqueia": false
+    },
+    {
+     "x": 26,
+     "y": 15,
+     "tipo": "pedra_3",
+     "bloqueia": true
+    }
+   ]
+  }
+ ]
+}
