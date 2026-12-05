@@ -1161,5 +1161,12 @@
   "selo_trovao": "../cima/icone_selo_trovao.webp",
   "tonico_mai": "../cima/icone_tonico_mai.webp"
  },
- "aguaGrade": 4
+ "aguaGrade": 4,
+ "bordas": {
+  "grama/terra": "borda_grama_terra.webp",
+  "grama/areia": "borda_grama_areia.webp",
+  "areia/agua": "borda_areia_agua.webp",
+  "grama/praca": "borda_grama_praca.webp",
+  "mato/grama": "borda_mato_grama.webp"
+ }
 }
