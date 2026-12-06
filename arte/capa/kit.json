@@ -287,6 +287,11 @@
    "arquivo": "obj_parede_v_dir.webp",
    "origemX": 0.5,
    "origemY": 1.0
+  },
+  "farol": {
+   "arquivo": "obj_farol.webp",
+   "origemX": 0.32,
+   "origemY": 0.9424
   }
  },
  "folhas": {
@@ -972,7 +977,12 @@
    "arquivo": "fachada_casa_madeira.webp",
    "origemX": 0.3957,
    "origemY": 0.9197,
-   "losango": 480
+   "losango": 480,
+   "portaAberta": {
+    "arquivo": "vao_casa_madeira.webp",
+    "x": 227,
+    "y": 398
+   }
   },
   "casa_palha": {
    "arquivo": "fachada_casa_palha.webp",
