@@ -299,7 +299,7 @@
    "andar": 8,
    "inicioAndar": 1,
    "linhas": 4,
-   "passo": 0,
+   "passo": 101.0,
    "lpc": true
   },
   "orvash": {
@@ -323,7 +323,7 @@
    "andar": 8,
    "inicioAndar": 1,
    "linhas": 4,
-   "passo": 0,
+   "passo": 111.5,
    "lpc": true
   },
   "dunvash": {
@@ -335,7 +335,7 @@
    "andar": 8,
    "inicioAndar": 1,
    "linhas": 4,
-   "passo": 0,
+   "passo": 122.5,
    "lpc": true
   },
   "haevel": {
@@ -346,7 +346,7 @@
    "colunas": 13,
    "andar": 8,
    "linhas": 4,
-   "passo": 0,
+   "passo": 42.0,
    "lpc": true,
    "escala": 1.5
   },
@@ -359,7 +359,7 @@
    "andar": 8,
    "inicioAndar": 1,
    "linhas": 4,
-   "passo": 0,
+   "passo": 107.0,
    "lpc": true
   },
   "myrka": {
@@ -371,7 +371,7 @@
    "andar": 8,
    "inicioAndar": 1,
    "linhas": 4,
-   "passo": 0,
+   "passo": 109.5,
    "lpc": true
   },
   "thalka": {
@@ -383,7 +383,7 @@
    "andar": 8,
    "inicioAndar": 1,
    "linhas": 4,
-   "passo": 0,
+   "passo": 86.5,
    "lpc": true
   },
   "thalen": {
@@ -394,7 +394,7 @@
    "colunas": 13,
    "andar": 8,
    "linhas": 4,
-   "passo": 0,
+   "passo": 36.0,
    "lpc": true,
    "escala": 1.5
   },
@@ -406,7 +406,7 @@
    "colunas": 13,
    "andar": 8,
    "linhas": 4,
-   "passo": 0,
+   "passo": 50.0,
    "lpc": true,
    "escala": 1.5
   },
@@ -418,7 +418,7 @@
    "colunas": 13,
    "andar": 8,
    "linhas": 4,
-   "passo": 0,
+   "passo": 42.0,
    "lpc": true,
    "escala": 1.5
   },
@@ -430,7 +430,7 @@
    "colunas": 13,
    "andar": 8,
    "linhas": 4,
-   "passo": 0,
+   "passo": 40.0,
    "lpc": true,
    "escala": 1.5
   },
@@ -442,7 +442,7 @@
    "colunas": 13,
    "andar": 8,
    "linhas": 4,
-   "passo": 0,
+   "passo": 50.0,
    "lpc": true,
    "escala": 1.5
   },
